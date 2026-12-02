@@ -30,15 +30,17 @@ Career progression: AI Specialist; Automation Specialist; AI & Automation; Assoc
 - **Geo-AI | AI Article Generation & SEO Automation** — AI-assisted content workflow for keyword research, image generation, SEO optimization, and article creation.
 - **RAG-Based Knowledge Chatbot** — Retrieval-augmented chatbot using connected documents and knowledge bases for context-grounded answers.
 - **Meta WhatsApp AI Chatbot** — WhatsApp conversational automation with Meta integration, AI-generated responses, and CRM-connected workflows.
-- **Nexus | VAPI AI Missed-Call Follow-Up** — AI calling workflow to identify missed calls from integrated database records and initiate automated callbacks using VAPI. See [NuhailIqbal/NEXUS](https://github.com/NuhailIqbal/NEXUS).
+- **[WhatsApp CRM Support Desk](https://github.com/NuhailIqbal/whatsapp-crm-support-desk)** — FastAPI, PostgreSQL, and n8n demo with duplicate handling, a CRM retry path, and human review.
+- **[RAG Eval Lab](https://github.com/NuhailIqbal/rag-eval-lab)** — Python evaluation harness with 16 synthetic cases and GitHub Actions regression checks.
+- **AI Missed-Call Follow-Up** — A live Vapi calling tool that uses a FastAPI and PostgreSQL backend to identify missed calls and trigger automated callbacks. [Watch the demo](https://youtu.be/8fhhPkKQ67o).
 
 ## 🎓 Education
 
-**GCU Lahore — Bachelor of Science in Computer Science, Completed 2024**
+**GCU Lahore — BS Computer Science, 2025–2029 (expected) · CGPA 3.2**
 Relevant coursework: Artificial Intelligence, Data Structures, Databases, Software Engineering
 
 ## 📬 How to Reach Me
 
-💼 Connect with me on [LinkedIn](https://www.linkedin.com/in/nuhail-iqbal-a93b1935b)
+💼 [Portfolio](https://nuhail.netlify.app) · Connect with me on [LinkedIn](https://www.linkedin.com/in/nuhail-iqbal-a93b1935b)
 
 📧 Email: nuhailkhan836@icloud.com
